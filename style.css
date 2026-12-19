@@ -115,6 +115,13 @@ nav a:hover {
 .btn:hover {
   background-color: #e0b020;
 }
+.hero-emblem {
+  width: 135px;
+  height: auto;
+  display: block;
+  margin: 0 auto 1.25rem;
+}
+
 
 /* Sections */
 .section {
