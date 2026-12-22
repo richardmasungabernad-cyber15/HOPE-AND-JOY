@@ -54,7 +54,7 @@ hope-and-joy-website/
 ## How to Run Locally
 1. Clone this repository:
    ```bash
-   git clone https://github.com<richardmasungabernad-cyber15/<HOPE-AND-JOY>.git
+   git clone https://github.com/richardmasungabernad-cyber15/HOPE-AND-JOY.git
    ```
 2. Open the project folder and double-click `index.html` to view it in any web browser.
 
