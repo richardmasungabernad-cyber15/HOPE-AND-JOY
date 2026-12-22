@@ -33,9 +33,6 @@ hope-and-joy-website/
 ├── README.md           # Project documentation
 └── images/             # School emblem and campus gallery photos
     ├── emblem.png
-    ├── campus.jpg
-    ├── lab.jpg
-    └── sports.jpg
 ```
 
 ---
@@ -55,7 +52,7 @@ hope-and-joy-website/
 ## How to Run Locally
 1. Clone this repository:
    ```bash
-   git clone https://github.com<your-github-username>/<your-repo-name>.git
+   git clone https://github.com<richardmasungabernad-cyber15/<HOPE-AND-JOY>.git
    ```
 2. Open the project folder and double-click `index.html` to view it in any web browser.
 
