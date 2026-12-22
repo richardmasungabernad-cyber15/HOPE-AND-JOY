@@ -7,7 +7,7 @@ A responsive, zero-budget static website built for **Hope and Joy Secondary Scho
 [Open the website](https://richardmasungabernad-cyber15.github.io/HOPE-AND-JOY/)
 
 ## DOCUMENTATION
-[Gantt chart, Planning and Budget)(https://docs.google.com/spreadsheets/d/1CbpEd1MLQnBsvGN1uR_tkX1TYJNFjSb-dSZKn-PfGK0/edit?usp=sharing) 
+[Gantt chart, Planning and Budget](https://docs.google.com/spreadsheets/d/1CbpEd1MLQnBsvGN1uR_tkX1TYJNFjSb-dSZKn-PfGK0/edit?usp=sharing) 
 ---
 
 ## Project Overview & Scope
