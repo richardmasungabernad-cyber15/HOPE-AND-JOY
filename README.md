@@ -4,8 +4,10 @@
 A responsive, zero-budget static website built for **Hope and Joy Secondary School** (NECTA Centre **S5121**, Mbweni, Dar es Salaam) as part of a university **Project Management** module assignment.
 
 ## Live Demo
-* **Live Website:** `https://<richardmasungabernad-cyber15>.github.io/<HOPE-AND-JOY>/` *(Update with your actual GitHub Pages URL once deployed)*
+[Open the website](https://richardmasungabernad-cyber15.github.io/HOPE-AND-JOY/)
 
+## DOCUMENTATION
+[Gantt chart, Planning and Budget)(https://docs.google.com/spreadsheets/d/1CbpEd1MLQnBsvGN1uR_tkX1TYJNFjSb-dSZKn-PfGK0/edit?usp=sharing) 
 ---
 
 ## Project Overview & Scope
